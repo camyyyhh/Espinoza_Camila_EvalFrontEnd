@@ -1,0 +1,156 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: Arial, sans-serif;
+background-color: #f2f4f7;
+display: flex;
+justify-content: center;
+align-items: center;
+min-height: 100vh;
+padding: 20px;
+}
+
+.contenedor {
+background-color: white;
+padding: 30px;
+border-radius: 12px;
+width: 100%;
+max-width: 560px;
+box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+h1 {
+text-align: center;
+margin-bottom: 20px;
+color: #1f2937;
+}
+
+p {
+text-align: center;
+margin-bottom: 20px;
+color: #555;
+}
+
+label {
+display: block;
+margin-top: 15px;
+margin-bottom: 5px;
+font-weight: bold;
+color: #333;
+}
+
+input {
+width: 100%;
+padding: 10px;
+border: 1px solid #cbd5e1;
+border-radius: 8px;
+font-size: 14px;
+}
+
+button {
+width: 100%;
+margin-top: 25px;
+padding: 12px;
+background-color: #2563eb;
+color: white;
+border: none;
+border-radius: 8px;
+font-size: 16px;
+cursor: pointer;
+transition: 0.3s;
+}
+
+button:hover {
+background-color: #1d4ed8;
+}
+
+#resultado {
+margin-top: 25px;
+padding: 15px;
+border-radius: 8px;
+background-color: #e2e8f0;
+color: #111827;
+font-weight: bold;
+text-align: center;
+line-height: 1.5;
+}
+
+#resultado{
+margin-top: 25px;
+padding: 20px;
+border-radius: 14px;
+font-size: 15px;
+line-height: 1.8;
+font-weight: 500;
+transition: 0.3s;
+border: 2px solid transparent;
+box-shadow: 0px 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Portafolio Agresivo */
+
+.agresivo{
+background: linear-gradient(135deg, #dcfce7, #bbf7d0);
+color: #14532d;
+border-color: #22c55e;
+}
+
+/* Portafolio Equilibrado */
+
+.equilibrado{
+background: linear-gradient(135deg, #dbeafe, #bfdbfe);
+color: #1e3a8a;
+border-color: #3b82f6;
+}
+
+/* Portafolio Conservador */
+
+.conservador{
+background: linear-gradient(135deg, #fef3c7, #fde68a);
+color: #92400e;
+border-color: #f59e0b;
+}
+
+/* Portafolio en Riesgo */
+
+.riesgo{
+background: linear-gradient(135deg, #fee2e2, #fecaca);
+color: #991b1b;
+border-color: #ef4444;
+}
+
+.fila{
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.campo{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.campo label{
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #7a0000;
+}
+
+.campo input{
+    padding: 10px;
+    border-radius: 8px;
+    border: 2px solid #d6d6d6;
+    font-size: 14px;
+}
+
+.campo input:focus{
+    outline: none;
+    border-color: #b30000;
+    box-shadow: 0 0 5px rgba(179,0,0,0.4);
+}
+

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>fintech InvestPro distribucion de capitales</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="contenedor">
+    <h1>Calculo de portafolio</h1>
+    <p>Ingresa tus datos correctamente</p>
+
+    <label for="nombre">Nombre del cliente:</label>
+    <input type="text" id="nombre">
+
+    <label for="capital">Capital total a invertir:</label>
+    <input type="number" id="capital" min="0" max="20" step="1">
+
+    <div class="fila">
+
+    <div class="campo">
+        <label for="instrumento1">Instrumento 1:</label>
+        <input type="text" id="instrumento1">
+    </div>
+
+    <div class="campo">
+        <label for="porcentaje1">% Instrumento 1:</label>
+        <input type="number" id="porcentaje1" min="0" max="100">
+    </div>
+
+    <div class="campo">
+        <label for="rentabilidad1">% Rent.Anual:</label>
+        <input type="number" id="rentabilidad1" min="-20" max="50">
+    </div>
+
+</div>
+
+<div class="fila">
+
+    <div class="campo">
+        <label for="instrumento2">Instrumento 2:</label>
+        <input type="text" id="instrumento2">
+    </div>
+
+    <div class="campo">
+        <label for="porcentaje2">% Instrumento 2:</label>
+        <input type="number" id="porcentaje2" min="0" max="100">
+    </div>
+
+    <div class="campo">
+        <label for="rentabilidad2">% Rent.Anual:</label>
+        <input type="number" id="rentabilidad2" min="-20" max="50">
+    </div>
+
+</div>
+
+<div class="fila">
+
+    <div class="campo">
+        <label for="instrumento3">Instrumento 3:</label>
+        <input type="text" id="instrumento3">
+    </div>
+
+    <div class="campo">
+        <label for="porcentaje3">% Instrumento 3:</label>
+        <input type="number" id="porcentaje3" min="0" max="100">
+    </div>
+
+    <div class="campo">
+        <label for="rentabilidad3">% Rent.Anual:</label>
+        <input type="number" id="rentabilidad3" min="-20" max="50">
+    </div>
+
+</div>
+
+<div class="fila">
+
+    <div class="campo">
+        <label for="instrumento4">Instrumento 4:</label>
+        <input type="text" id="instrumento4">
+    </div>
+
+    <div class="campo">
+        <label for="porcentaje4">% Instrumento 4:</label>
+        <input type="number" id="porcentaje4" min="0" max="100">
+    </div>
+
+    <div class="campo">
+        <label for="rentabilidad4">% Rent.Anual:</label>
+        <input type="number" id="rentabilidad4" min="-20" max="50">
+    </div>
+
+</div>
+
+    <button id="btnCalcular">Calcular portafolio</button>
+
+    <div id="resultado">Resultado</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
